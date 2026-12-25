@@ -31,7 +31,7 @@
 ## Quickstart (< 5 Commands)
 
 ```
-git clone [https://github.com/akkii01/casio-mofmind.git](https://github.com/akkii01/casio-mofmind.git)
+git clone https://github.com/akkii01/casio-mofmind.git
 cd casio-mofmind
 python -m venv venv && .\venv\Scripts\Activate
 pip install -e .
