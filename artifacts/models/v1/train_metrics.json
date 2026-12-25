@@ -1,0 +1,11 @@
+{
+  "n_params": 426945,
+  "speaker_eer_pct": 2.773,
+  "speaker_mindcf": 0.1819,
+  "prosody_batch_mean_cos": 0.1021,
+  "test_touch_macro_f1": 0.9305,
+  "test_va_mae": 0.0532,
+  "test_policy_ce_nats": 0.8541,
+  "test_step_kl_nats": 1.6e-05,
+  "train_time_s": 129.57
+}

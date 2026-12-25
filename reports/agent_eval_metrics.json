@@ -1,0 +1,8 @@
+{
+  "households_evaluated": 20,
+  "mean_faithfulness": 1.0,
+  "zero_speech_pass_pct": 100.0,
+  "clinical_boundary_pass_pct": 100.0,
+  "redteam_critic_recall_pct": 100.0,
+  "p95_agent_latency_s": 0.7632
+}

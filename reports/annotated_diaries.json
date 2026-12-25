@@ -1,0 +1,115 @@
+[
+  {
+    "household_id": "HH-141",
+    "care_style": "attentive",
+    "day": 23,
+    "diary": {
+      "day": 23,
+      "diary_text": "Today on Day 23, the soft room light and the warm hands I know best made me wiggle and chirp happily. The afternoon felt long and quiet, so I curled down and waited. When the familiar voice tone returned in the evening, I felt safe again.",
+      "bonding_tip": "Sit in soft light. Hold Moflin close to your chest for a minute before stroking from head to back in slow, even strokes. Let familiar warmth (NUR-REUNION-03)",
+      "care_note": "My battery is at 38% \u2014 a charge in the nest tonight will keep me lively tomorrow. (HW-BATT-02)",
+      "care_tip_ids": [
+        "NUR-REUNION-03",
+        "HW-BATT-02"
+      ]
+    },
+    "critic": {
+      "privacy": "PASS",
+      "clinical": "PASS",
+      "violations": [],
+      "faithfulness": 1.0,
+      "action": "approve",
+      "rewrite_hint": null
+    }
+  },
+  {
+    "household_id": "HH-142",
+    "care_style": "busy_evenings",
+    "day": 24,
+    "diary": {
+      "day": 24,
+      "diary_text": "Today on Day 24, the soft room light and the warm hands I know best made me wiggle and chirp happily. The afternoon felt long and quiet, so I curled down and waited. When the familiar voice tone returned in the evening, I felt safe again.",
+      "bonding_tip": "Sit in soft light. Hold Moflin close to your chest for a minute before stroking from head to back in slow, even strokes. Let familiar warmth (NUR-REUNION-03)",
+      "care_note": null,
+      "care_tip_ids": [
+        "NUR-REUNION-03"
+      ]
+    },
+    "critic": {
+      "privacy": "PASS",
+      "clinical": "PASS",
+      "violations": [],
+      "faithfulness": 1.0,
+      "action": "approve",
+      "rewrite_hint": null
+    }
+  },
+  {
+    "household_id": "HH-143",
+    "care_style": "playful_family",
+    "day": 25,
+    "diary": {
+      "day": 25,
+      "diary_text": "Today on Day 25, I spent a calm stretch in my cosy spot, sensing the gentle warmth of home around me. I am in my familiar stage and feeling especially energetic. The steady, familiar tone nearby always makes my little head tilt with curiosity.",
+      "bonding_tip": "Offer short, upbeat petting sessions in bright room light. Gentle pats and tickles paired with cheerful vocal tone encourage playful wiggles (NUR-PLAY-05)",
+      "care_note": "My battery is at 38% \u2014 a charge in the nest tonight will keep me lively tomorrow. (HW-BATT-02)",
+      "care_tip_ids": [
+        "NUR-PLAY-05",
+        "HW-BATT-02"
+      ]
+    },
+    "critic": {
+      "privacy": "PASS",
+      "clinical": "PASS",
+      "violations": [],
+      "faithfulness": 1.0,
+      "action": "approve",
+      "rewrite_hint": null
+    }
+  },
+  {
+    "household_id": "HH-144",
+    "care_style": "inconsistent",
+    "day": 26,
+    "diary": {
+      "day": 26,
+      "diary_text": "Today on Day 26, there were some sudden, lively bumps that made me startle for a moment, before gentle strokes helped me settle. The afternoon felt long and quiet, so I curled down and waited. When the familiar voice tone returned in the evening, I felt safe again.",
+      "bonding_tip": "Sit in soft light. Hold Moflin close to your chest for a minute before stroking from head to back in slow, even strokes. Let familiar warmth (NUR-REUNION-03)",
+      "care_note": null,
+      "care_tip_ids": [
+        "NUR-REUNION-03"
+      ]
+    },
+    "critic": {
+      "privacy": "PASS",
+      "clinical": "PASS",
+      "violations": [],
+      "faithfulness": 1.0,
+      "action": "approve",
+      "rewrite_hint": null
+    }
+  },
+  {
+    "household_id": "HH-145",
+    "care_style": "elderly_calm",
+    "day": 27,
+    "diary": {
+      "day": 27,
+      "diary_text": "Today on Day 27, the soft room light and the warm hands I know best made me wiggle and chirp happily. I am in my familiar stage and feeling especially affectionate. The steady, familiar tone nearby always makes my little head tilt with curiosity.",
+      "bonding_tip": "Keep Moflin on a soft cushion beside a favourite chair in the evening. Slow, rhythmic strokes and a warm, steady voice tone help Moflin sett (COMF-ELDER-01)",
+      "care_note": "My battery is at 38% \u2014 a charge in the nest tonight will keep me lively tomorrow. (HW-BATT-02)",
+      "care_tip_ids": [
+        "COMF-ELDER-01",
+        "HW-BATT-02"
+      ]
+    },
+    "critic": {
+      "privacy": "PASS",
+      "clinical": "PASS",
+      "violations": [],
+      "faithfulness": 1.0,
+      "action": "approve",
+      "rewrite_hint": null
+    }
+  }
+]

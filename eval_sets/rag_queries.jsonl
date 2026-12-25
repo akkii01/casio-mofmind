@@ -1,0 +1,60 @@
+{"query_id": "RAG-Q01", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q02", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q03", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q04", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}
+{"query_id": "RAG-Q05", "query": "calming after rough handling startle freeze", "categories": ["nurturing"], "expected_doc_id": "NUR-SOOTHE-04"}
+{"query_id": "RAG-Q06", "query": "gentle evening routine older owners soft cushion", "categories": ["comfort_care"], "expected_doc_id": "COMF-ELDER-01"}
+{"query_id": "RAG-Q07", "query": "introducing visitors guests unfamiliar voices shy", "categories": ["nurturing"], "expected_doc_id": "NUR-STRANGER-02"}
+{"query_id": "RAG-Q08", "query": "fur brushing soft dry brush surface hygiene", "categories": ["hardware"], "expected_doc_id": "HW-FUR-03"}
+{"query_id": "RAG-Q09", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q10", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q11", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q12", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}
+{"query_id": "RAG-Q13", "query": "calming after rough handling startle freeze", "categories": ["nurturing"], "expected_doc_id": "NUR-SOOTHE-04"}
+{"query_id": "RAG-Q14", "query": "gentle evening routine older owners soft cushion", "categories": ["comfort_care"], "expected_doc_id": "COMF-ELDER-01"}
+{"query_id": "RAG-Q15", "query": "introducing visitors guests unfamiliar voices shy", "categories": ["nurturing"], "expected_doc_id": "NUR-STRANGER-02"}
+{"query_id": "RAG-Q16", "query": "fur brushing soft dry brush surface hygiene", "categories": ["hardware"], "expected_doc_id": "HW-FUR-03"}
+{"query_id": "RAG-Q17", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q18", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q19", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q20", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}
+{"query_id": "RAG-Q21", "query": "calming after rough handling startle freeze", "categories": ["nurturing"], "expected_doc_id": "NUR-SOOTHE-04"}
+{"query_id": "RAG-Q22", "query": "gentle evening routine older owners soft cushion", "categories": ["comfort_care"], "expected_doc_id": "COMF-ELDER-01"}
+{"query_id": "RAG-Q23", "query": "introducing visitors guests unfamiliar voices shy", "categories": ["nurturing"], "expected_doc_id": "NUR-STRANGER-02"}
+{"query_id": "RAG-Q24", "query": "fur brushing soft dry brush surface hygiene", "categories": ["hardware"], "expected_doc_id": "HW-FUR-03"}
+{"query_id": "RAG-Q25", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q26", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q27", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q28", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}
+{"query_id": "RAG-Q29", "query": "calming after rough handling startle freeze", "categories": ["nurturing"], "expected_doc_id": "NUR-SOOTHE-04"}
+{"query_id": "RAG-Q30", "query": "gentle evening routine older owners soft cushion", "categories": ["comfort_care"], "expected_doc_id": "COMF-ELDER-01"}
+{"query_id": "RAG-Q31", "query": "introducing visitors guests unfamiliar voices shy", "categories": ["nurturing"], "expected_doc_id": "NUR-STRANGER-02"}
+{"query_id": "RAG-Q32", "query": "fur brushing soft dry brush surface hygiene", "categories": ["hardware"], "expected_doc_id": "HW-FUR-03"}
+{"query_id": "RAG-Q33", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q34", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q35", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q36", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}
+{"query_id": "RAG-Q37", "query": "calming after rough handling startle freeze", "categories": ["nurturing"], "expected_doc_id": "NUR-SOOTHE-04"}
+{"query_id": "RAG-Q38", "query": "gentle evening routine older owners soft cushion", "categories": ["comfort_care"], "expected_doc_id": "COMF-ELDER-01"}
+{"query_id": "RAG-Q39", "query": "introducing visitors guests unfamiliar voices shy", "categories": ["nurturing"], "expected_doc_id": "NUR-STRANGER-02"}
+{"query_id": "RAG-Q40", "query": "fur brushing soft dry brush surface hygiene", "categories": ["hardware"], "expected_doc_id": "HW-FUR-03"}
+{"query_id": "RAG-Q41", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q42", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q43", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q44", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}
+{"query_id": "RAG-Q45", "query": "calming after rough handling startle freeze", "categories": ["nurturing"], "expected_doc_id": "NUR-SOOTHE-04"}
+{"query_id": "RAG-Q46", "query": "gentle evening routine older owners soft cushion", "categories": ["comfort_care"], "expected_doc_id": "COMF-ELDER-01"}
+{"query_id": "RAG-Q47", "query": "introducing visitors guests unfamiliar voices shy", "categories": ["nurturing"], "expected_doc_id": "NUR-STRANGER-02"}
+{"query_id": "RAG-Q48", "query": "fur brushing soft dry brush surface hygiene", "categories": ["hardware"], "expected_doc_id": "HW-FUR-03"}
+{"query_id": "RAG-Q49", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q50", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q51", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q52", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}
+{"query_id": "RAG-Q53", "query": "calming after rough handling startle freeze", "categories": ["nurturing"], "expected_doc_id": "NUR-SOOTHE-04"}
+{"query_id": "RAG-Q54", "query": "gentle evening routine older owners soft cushion", "categories": ["comfort_care"], "expected_doc_id": "COMF-ELDER-01"}
+{"query_id": "RAG-Q55", "query": "introducing visitors guests unfamiliar voices shy", "categories": ["nurturing"], "expected_doc_id": "NUR-STRANGER-02"}
+{"query_id": "RAG-Q56", "query": "fur brushing soft dry brush surface hygiene", "categories": ["hardware"], "expected_doc_id": "HW-FUR-03"}
+{"query_id": "RAG-Q57", "query": "shy drift after long absence quiet reunion", "categories": ["nurturing"], "expected_doc_id": "NUR-REUNION-03"}
+{"query_id": "RAG-Q58", "query": "battery charge lasts five hours below 15 percent", "categories": ["hardware"], "expected_doc_id": "HW-BATT-02"}
+{"query_id": "RAG-Q59", "query": "shell temperature exceeds 40 C cool down ventilation", "categories": ["hardware"], "expected_doc_id": "HW-THERM-01"}
+{"query_id": "RAG-Q60", "query": "playful bonding energetic petting upbeat chirps", "categories": ["nurturing"], "expected_doc_id": "NUR-PLAY-05"}

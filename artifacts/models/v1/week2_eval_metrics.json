@@ -1,0 +1,23 @@
+{
+  "n_params": 426945,
+  "speaker_eer_pct": 2.773,
+  "speaker_mindcf": 0.1819,
+  "prosody_batch_mean_cos": 0.1021,
+  "test_touch_macro_f1": 0.9305,
+  "test_va_mae": 0.0532,
+  "test_policy_ce_nats": 0.8541,
+  "test_step_kl_nats": 1.6e-05,
+  "train_time_s": 129.57,
+  "fp32_path": "D:\\7TH PROJECT\\casio-mofmind\\artifacts\\models\\v1\\mofbrain.onnx",
+  "int8_path": "D:\\7TH PROJECT\\casio-mofmind\\artifacts\\models\\v1\\mofbrain_int8.onnx",
+  "fp32_size_mb": 1.668,
+  "int8_size_mb": 0.76,
+  "parity_steps": 500,
+  "max_abs_diff_fp32": 2.384e-06,
+  "parity_pass": true,
+  "mean_daily_kl_nats": 0.00011,
+  "max_daily_kl_nats": 0.00322,
+  "day50_js_divergence": 0.0491,
+  "onnx_p50_ms": 0.938,
+  "onnx_p95_ms": 1.576
+}

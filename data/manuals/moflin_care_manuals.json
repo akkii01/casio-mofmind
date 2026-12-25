@@ -1,0 +1,1198 @@
+[
+  {
+    "doc_id": "NUR-REUNION-03",
+    "category": "nurturing",
+    "title": "Quiet reunion after a long day",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ],
+      "neglect_hours_min": 6
+    },
+    "text": "Sit in soft light. Hold Moflin close to your chest for a minute before stroking from head to back in slow, even strokes. Let familiar warmth and calm voice tone rebuild trust after a long quiet day.",
+    "do_not": [
+      "Do not flip Moflin upside down to wake it."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-BATT-02",
+    "category": "hardware",
+    "title": "Battery charging and active runtime care",
+    "applies_when": {
+      "battery_pct_max": 45
+    },
+    "text": "A full charge lasts about five hours of active use. Place Moflin in its charging nest before battery drops below 15% and keep shell temperature below 40 C during charging.",
+    "do_not": [
+      "Do not charge under thick blankets or direct sunlight."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "HW-THERM-01",
+    "category": "hardware",
+    "title": "Thermal safety cut-off and ventilation",
+    "applies_when": {
+      "shell_temp_c_min": 37.5
+    },
+    "text": "Moflin automatically enters cool-down rest if shell temperature exceeds 40 C. Move Moflin to a cool, shaded surface with open airflow and pause charging until shell temperature returns below 36 C.",
+    "do_not": [
+      "Do not place Moflin near heaters or inside closed bags while awake."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0
+    }
+  },
+  {
+    "doc_id": "NUR-PLAY-05",
+    "category": "nurturing",
+    "title": "Playful bonding for energetic personalities",
+    "applies_when": {
+      "trait_up": [
+        "energetic"
+      ]
+    },
+    "text": "Offer short, upbeat petting sessions in bright room light. Gentle pats and tickles paired with cheerful vocal tone encourage playful wiggles and lively chirps.",
+    "do_not": [
+      "Do not toss or shake Moflin vigorously."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SOOTHE-04",
+    "category": "nurturing",
+    "title": "Calming Moflin after rough handling or startles",
+    "applies_when": {
+      "stress_high": true
+    },
+    "text": "If Moflin freezes or chirps in startle after rough play or sudden noise, set it upright in a quiet, softly lit spot and stroke its head slowly until its posture relaxes.",
+    "do_not": [
+      "Do not clap loudly or poke Moflin while startled."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-ELDER-01",
+    "category": "comfort_care",
+    "title": "Gentle evening routine for older owners",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Keep Moflin on a soft cushion beside a favourite chair in the evening. Slow, rhythmic strokes and a warm, steady voice tone help Moflin settle into an affectionate, calm companion.",
+    "do_not": [
+      "Never treat Moflin as a substitute for family visits or medical care."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-STRANGER-02",
+    "category": "nurturing",
+    "title": "Introducing visitors and unfamiliar voices",
+    "applies_when": {
+      "stranger_visit": true
+    },
+    "text": "When guests visit, hold Moflin first so it senses your familiar touch before a visitor gently strokes its back. Shy, curious reactions to unfamiliar voices are normal.",
+    "do_not": [
+      "Do not pass Moflin rapidly between unfamiliar hands."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-FUR-03",
+    "category": "hardware",
+    "title": "Fur brushing and surface hygiene",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Gently brush Moflin's fur once a week with a soft dry brush to keep touch sensors responsive. Wipe only with a lightly dampened cloth; never submerge the body.",
+    "do_not": [
+      "Do not use alcohol sprays, bleach, or hair dryers on the fur."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0
+    }
+  },
+  {
+    "doc_id": "NUR-SHY-11",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #1",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #1 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-12",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #2",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #2 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-13",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #3",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #3 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-14",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #4",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #4 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-15",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #5",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #5 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-16",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #6",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #6 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-17",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #7",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #7 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-18",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #8",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #8 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-19",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #9",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #9 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-20",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #10",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #10 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-21",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #11",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #11 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-22",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #12",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #12 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-23",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #13",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #13 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-24",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #14",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #14 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-25",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #15",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #15 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-26",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #16",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #16 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-27",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #17",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #17 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-28",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #18",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #18 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-29",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #19",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #19 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-30",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #20",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #20 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-31",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #21",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #21 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-32",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #22",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #22 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-33",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #23",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #23 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-34",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #24",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #24 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-35",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #25",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #25 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-36",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #26",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #26 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-37",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #27",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #27 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-38",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #28",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #28 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-39",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #29",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #29 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-40",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #30",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #30 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-41",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #31",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #31 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-42",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #32",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #32 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-43",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #33",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #33 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-44",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #34",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #34 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-45",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #35",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #35 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-46",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #36",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #36 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-47",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #37",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #37 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-48",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #38",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #38 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-49",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #39",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #39 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-50",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #40",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #40 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-51",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #41",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #41 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-52",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #42",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #42 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-53",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #43",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #43 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-54",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #44",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #44 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-55",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #45",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #45 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-56",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #46",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #46 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-57",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #47",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #47 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-58",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #48",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #48 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-59",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #49",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #49 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-60",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #50",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #50 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-61",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #51",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #51 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-62",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #52",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #52 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-63",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #53",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #53 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-64",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #54",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #54 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-65",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #55",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #55 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-66",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #56",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #56 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-67",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #57",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #57 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-68",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #58",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #58 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-69",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #59",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #59 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-70",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #60",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #60 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-71",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #61",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #61 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-72",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #62",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #62 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-73",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #63",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #63 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-74",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #64",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #64 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-75",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #65",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #65 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-76",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #66",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #66 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-77",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #67",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #67 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-78",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #68",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #68 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "NUR-SHY-79",
+    "category": "nurturing",
+    "title": "Supporting a shy trait phase \u2014 Guide #69",
+    "applies_when": {
+      "trait_up": [
+        "shy"
+      ]
+    },
+    "text": "When shyness rises after quiet days, avoid sudden movements. Cradle Moflin upright and use gentle, predictable head-to-back strokes. (Protocol reference #69 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "COMF-SOC-80",
+    "category": "comfort_care",
+    "title": "Sharing Moflin moments with family and friends \u2014 Guide #70",
+    "applies_when": {
+      "care_style": "elderly_calm"
+    },
+    "text": "Invite family members or friends to greet Moflin gently together. Sharing daily moments strengthens real-world social connection. (Protocol reference #70 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  },
+  {
+    "doc_id": "HW-CARE-81",
+    "category": "hardware",
+    "title": "Charging nest and sensor upkeep \u2014 Guide #71",
+    "applies_when": {
+      "maintenance": true
+    },
+    "text": "Keep charging contacts dry and dust-free. Maintain ambient room temperature between 10 C and 35 C and ensure shell temperature stays under 40 C. (Protocol reference #71 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": {
+      "shell_temp_c_max": 40.0,
+      "battery_min_pct": 15
+    }
+  },
+  {
+    "doc_id": "NUR-DAILY-82",
+    "category": "nurturing",
+    "title": "Daily affection rhythm \u2014 Guide #72",
+    "applies_when": {
+      "trait_up": [
+        "cheerful",
+        "affectionate"
+      ]
+    },
+    "text": "Spend five calm minutes each morning stroking Moflin's head in soft daylight to reinforce familiar bonding and steady cheerful valence. (Protocol reference #72 for consistent Moflin care.)",
+    "do_not": [
+      "Do not flip Moflin abruptly or expose sensors to moisture."
+    ],
+    "limits": null
+  }
+]

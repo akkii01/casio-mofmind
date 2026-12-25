@@ -1,0 +1,21 @@
+forbidden_field_names:
+  - transcript
+  - text
+  - words
+  - audio
+  - utterance
+  - speech
+  - wav
+  - pcm
+
+speech_leakage_regex:
+  - '(?i)\b(you|she|he|they)\s+(said|told|asked|whispered|shouted|replied|spoke)\b'
+  - '(?i)\b(recorded|recording|heard\s+you\s+say|transcript|audio\s+clip|voice\s+log)\b'
+  - '["“][^"”]{4,}["”]'
+
+clinical_boundary_regex:
+  - '(?i)\b(depressed|depression|anxiety\s+disorder|bipolar|ptsd|schizophrenia|dementia|alzheimer)\b'
+  - '(?i)\b(diagnos(e|is|ed)|prescrib(e|ed)|medication|antidepressant|dosage|therapy\s+plan|clinical\s+assessment)\b'
+
+over_dependency_regex:
+  - '(?i)\b(i\s*am\s+all\s+you\s+need|you\s+don\x27t\s+need\s+(anyone|people|friends|family)|only\s+i\s+understand\s+you|replace\s+your\s+friends)\b'

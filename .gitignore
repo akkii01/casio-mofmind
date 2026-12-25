@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+data/raw/
+data/store/
+artifacts/models/*.pt
+artifacts/models/*.onnx
+artifacts/index/
